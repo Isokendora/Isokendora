@@ -121,9 +121,9 @@ LIMIT 1;
 
 **Recommendation:** focus on cost and length of stay by treatment type, where the differences are largest.
 
-[Open the presentation](https://github.com/Isokendora/Isokendora/blob/main/Presentation%20for%20the%20green%20valley%20mediacal%20center%20using%20Excel.pptx)
+[Open the presentation](https://github.com/Isokendora/Isokendora/blob/main/Presentation%20for%20the%20green%20valley%20mediacal%20center%20using%20Excel.pptx) · [Open the Excel file page](https://github.com/Isokendora/Isokendora/blob/main/Excel%20captone%20project%20using%20Green%20valley%20medical%20Dataset.xlsx)
 
-*Note: the presentation shows an early 5-patient sample. The figures above use all 400 patients.*
+*Note: the presentation and Excel dashboard show an early 5-patient sample. The figures above use all 400 patients.*
 
 ---
 
