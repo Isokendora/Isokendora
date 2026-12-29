@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 304" role="img" aria-label="Surgery costs three times as much as therapy">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect width="1000" height="304" rx="14" fill="#0E2A33"/>
+<text x="36" y="48" font-size="25" font-weight="700" fill="#FFFFFF">Surgery costs three times as much as therapy</text>
+<text x="36" y="76" font-size="16" fill="#B9CDD2">Average treatment cost per patient, with average recovery score</text>
+<text x="236" y="119" font-size="17" text-anchor="end" fill="#FFFFFF">Surgery</text><rect x="252" y="100" width="487" height="26" rx="4" fill="#FF8A5B"/><text x="749" y="119" font-size="17" font-weight="600" fill="#FFFFFF">$12,619  (score 76.8)</text>
+<text x="236" y="157" font-size="17" text-anchor="end" fill="#FFFFFF">Therapy</text><rect x="252" y="138" width="153" height="26" rx="4" fill="#2F9C8A"/><text x="415" y="157" font-size="17" font-weight="600" fill="#FFFFFF">$3,954  (score 76.1)</text>
+<text x="236" y="195" font-size="17" text-anchor="end" fill="#FFFFFF">Medication</text><rect x="252" y="176" width="112" height="26" rx="4" fill="#2F9C8A"/><text x="374" y="195" font-size="17" font-weight="600" fill="#FFFFFF">$2,891  (score 75.7)</text>
+<text x="236" y="233" font-size="17" text-anchor="end" fill="#FFFFFF">Observation</text><rect x="252" y="214" width="42" height="26" rx="4" fill="#2F9C8A"/><text x="304" y="233" font-size="17" font-weight="600" fill="#FFFFFF">$1,080  (score 72.9)</text>
+<text x="36" y="286" font-size="14" fill="#B9CDD2">400 patients. Practice dataset.</text>
+</svg>
