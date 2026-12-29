@@ -1,50 +1,88 @@
-# Hi, I'm Isoken Osai 👋
-
-### Healthcare Data Analyst | SQL · Power BI · Excel · Tableau
+<p align="center"><img src="assets/banner.svg" alt="Isoken Theodora Osai, Healthcare Data Analyst" width="100%"></p>
 
 I turn healthcare data into clear answers: who is most at risk, where care is falling short, and what to do next.
 
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-0E2A33?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-2F9C8A?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-C4532A?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-2F6B5E?style=for-the-badge)
+
+## Projects at a glance
+
+| | Project | Tool | What I found |
+|---|---|---|---|
+| 1 | [Global HIV Trends](#1-global-hiv-trends) | Power BI | Deaths are down 70% from their peak, but one region is being left behind |
+| 2 | [CityCare Trust](#2-citycare-trust-hospital-performance) | Power BI | Oncology mortality is three times the overall rate |
+| 3 | [VitalLink Health](#3-vitallink-patient-alerts) | Tableau | Nearly half of critical alerts miss the 2-hour target |
+| 4 | [Skin Cancer Risk](#4-skin-cancer-risk) | SQL | Patients aged 60+ have the most malignant diagnoses |
+| 5 | [Green Valley Medical Center](#5-green-valley-medical-center) | Excel | Surgery costs three times as much as therapy, with similar recovery scores |
 
 ---
 
-## 📊 Featured projects
+## 1. Global HIV Trends
 
-| Project | Tool | Question |
-|---|---|---|
-| [Global HIV Trends](#-global-hiv-trends--treatment-effectiveness) | Power BI | Is treatment working, and who is being missed? |
-| [Skin Cancer Risk](#-skin-cancer-risk-intelligence) | SQL | Which patients should be screened first? |
-| [Green Valley Medical Center](#-green-valley-medical-center) | Excel | What shapes patient recovery and cost? |
-| [Vitalink Telehealth Solutions](#-vitalink-telehealth-solutions) | Tableau | Telehealth dashboard |
+**Power BI · 150 countries · 2000 to 2024 · Team capstone with Pod Nova**
 
----
+**Question:** Is HIV treatment working, and who is being missed?
 
-## 🌍 Global HIV Trends & Treatment Effectiveness
-**Power BI · 150 countries · 9,763 records · 2000–2024 · Team capstone with Pod Nova**
+![Bar chart of HIV treatment coverage by region](assets/hiv.svg)
 
 - New infections are down **59%** since 2000, and deaths are down **70%** from their 2004 peak.
-- Treatment coverage rose from **1.4%** to **79%**.
-- The Eastern Mediterranean has the lowest coverage (**26.2%**) and the highest mortality rate (**3.81%**) of any region.
+- The Eastern Mediterranean has the lowest treatment coverage and the highest mortality rate (**3.81%**).
 - **Data quality catch:** the raw data shows deaths rising 1.2% in 2024. Comparing the same countries in both years shows a **4.4% fall**.
 
 **Recommendation:** direct funding by the number of untreated people, not by coverage percentage alone.
 
+[Download the presentation](https://github.com/Isokendora/Isokendora/raw/main/HIV_Trends_Deck.pptx)
+
 ---
 
-## 🔬 Skin Cancer Risk Intelligence
+## 2. CityCare Trust: hospital performance
+
+**Power BI · 4,000 admissions · 2,007 patients · 36 hospitals · Practice dataset**
+
+**Question:** How well are the hospitals performing, and where should leaders look first?
+
+![Bar chart of mortality by department](assets/citycare.svg)
+
+- **77.5%** of admissions ended in recovery, and **6.5%** were readmissions.
+- Average bed occupancy was **74%**, and the average wait was **7 days**.
+- Insurers reimbursed **95.5%** of the amount billed.
+
+**Recommendation:** review oncology first, taking into account how ill its patients are on arrival.
+
+[Download the Power BI dashboard](https://github.com/Isokendora/Isokendora/raw/main/power%20BI%20Project%2012.pbix)
+
+---
+
+## 3. VitalLink: patient alerts
+
+**Tableau · 10,500 alerts · 4,417 patients · January 2026 · Practice dataset**
+
+**Question:** Are clinicians responding to remote patient alerts in time?
+
+![Bar chart of alerts answered within 2 hours](assets/vitalink.svg)
+
+- **3,408** critical and warning alerts took longer than 2 hours to answer.
+- Results are similar across all four regions (**34% to 36%** on time), so this is not one team's problem.
+
+**Recommendation:** fix how alerts are prioritized across the whole service, starting with critical alerts.
+
+[Download the Tableau dashboard](https://github.com/Isokendora/Isokendora/raw/main/Vitalink%20telehealth%20solutions%20using%20Tableau.twbx)
+
+---
+
+## 4. Skin Cancer Risk
+
 **SQL · Team capstone with Pod Nova**
+
+**Question:** Which patients should be screened first?
 
 - Patients aged 60+ have the most malignant diagnoses (**203**).
 - The face is the body region with the most diagnoses (**278**).
-- **510** lesions were reported as growing, and **458** were biopsied.
+- Actinic keratosis (ACK) is the most common diagnosis (**461**).
 
-**Recommendation:** screen patients aged 60+ earlier, and fast-track growing lesions for biopsy review.
+**Recommendation:** offer earlier screening to patients aged 60+, with close checks of the face.
 
 <details>
-<summary>Sample query: which age group has the most skin cancer diagnoses?</summary>
+<summary><b>See a sample query</b></summary>
 
 ~~~sql
 SELECT
@@ -63,28 +101,28 @@ GROUP BY 1
 ORDER BY 2 DESC
 LIMIT 1;
 ~~~
+
 </details>
 
+[View the presentation](https://github.com/Isokendora/Isokendora/blob/main/DORI_Skin_Cancer_Capstone_v2%20using%20SQL.pdf) · [View the SQL code](https://github.com/Isokendora/Isokendora/blob/main/DORI%20CANCER.sql)
+
 ---
 
-## 🏥 Green Valley Medical Center
-**Excel · 400 patients · 7 departments**
+## 5. Green Valley Medical Center
+
+**Excel · 400 patients · 7 departments · Practice dataset**
+
+**Question:** What shapes patient recovery and cost?
+
+![Bar chart of average treatment cost by type](assets/greenvalley.svg)
 
 - The average recovery score is **75.3**, and the average stay is **5.4 days**.
-- Department averages sit close together, from **72.9** (Cardiology) to **76.6** (Dermatology).
-- Surgery averages **$12,619** per patient against **$3,954** for therapy, with similar recovery scores (**76.8** and **76.1**).
+- Department scores sit close together, from **72.9** (Cardiology) to **76.6** (Dermatology).
 
-**Recommendation:** look at cost and length of stay by treatment type, where the differences are much larger than between departments.
-
----
-
-## 💻 Vitalink Telehealth Solutions
-**Tableau**
-
-An interactive telehealth dashboard. Full write-up coming soon.
+**Recommendation:** focus on cost and length of stay by treatment type, where the differences are largest.
 
 ---
 
-## 🤝 Let's connect
+## Let's connect
 
 I'm interested in healthcare analytics projects and opportunities. Find me here on GitHub: [@Isokendora](https://github.com/Isokendora)
