@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-label="Isoken Theodora Osai, Healthcare Data Analyst">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.p{stroke-dasharray:1400;stroke-dashoffset:1400;animation:d 3s ease-out forwards}@keyframes d{to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.p{animation:none;stroke-dashoffset:0}}</style>
+<rect width="1000" height="280" rx="18" fill="#0E2A33"/>
+<text x="50" y="82" font-size="42" font-weight="700" fill="#FFFFFF">Isoken Theodora Osai</text>
+<text x="50" y="118" font-size="21" fill="#7FD6C2">Healthcare Data Analyst</text>
+<path class="p" d="M50 205H190l14-14 14 14h22l10 12 20-76 22 104 14-40h40l16-18 18 18H560" fill="none" stroke="#FF8A5B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="590" y="194" width="34" height="34" rx="4" fill="#2F9C8A"/>
+<rect x="642" y="170" width="34" height="58" rx="4" fill="#2F9C8A"/>
+<rect x="694" y="182" width="34" height="46" rx="4" fill="#2F9C8A"/>
+<rect x="746" y="146" width="34" height="82" rx="4" fill="#2F9C8A"/>
+<rect x="798" y="158" width="34" height="70" rx="4" fill="#2F9C8A"/>
+<rect x="850" y="120" width="34" height="108" rx="4" fill="#2F9C8A"/>
+<rect x="902" y="96" width="34" height="132" rx="4" fill="#FF8A5B"/>
+<text x="330" y="256" font-size="16" fill="#B9CDD2">From patient data to clear decisions</text>
+</svg>
