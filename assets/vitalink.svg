@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 266" role="img" aria-label="Nearly half of critical alerts miss the 2-hour target">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect width="1000" height="266" rx="14" fill="#0E2A33"/>
+<text x="36" y="48" font-size="25" font-weight="700" fill="#FFFFFF">Nearly half of critical alerts miss the 2-hour target</text>
+<text x="36" y="76" font-size="16" fill="#B9CDD2">Share of alerts answered within 2 hours, January 2026</text>
+<text x="236" y="119" font-size="17" text-anchor="end" fill="#FFFFFF">Critical</text><rect x="252" y="100" width="304" height="26" rx="4" fill="#FF8A5B"/><text x="566" y="119" font-size="17" font-weight="600" fill="#FFFFFF">54.2%</text>
+<text x="236" y="157" font-size="17" text-anchor="end" fill="#FFFFFF">Warning</text><rect x="252" y="138" width="151" height="26" rx="4" fill="#2F9C8A"/><text x="413" y="157" font-size="17" font-weight="600" fill="#FFFFFF">27.0%</text>
+<text x="236" y="195" font-size="17" text-anchor="end" fill="#FFFFFF">Both combined</text><rect x="252" y="176" width="197" height="26" rx="4" fill="#2F9C8A"/><text x="459" y="195" font-size="17" font-weight="600" fill="#FFFFFF">35.2%</text>
+<text x="36" y="248" font-size="14" fill="#B9CDD2">5,259 critical and warning alerts. Practice dataset.</text>
+</svg>
