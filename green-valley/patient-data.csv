@@ -1,0 +1,401 @@
+Patient ID,Department,Treatment Type,Doctor,Gender,Age,Treatment Cost,Hospital Stay (Days),Recovery Score,Age Group,Cost Category
+P1001,Dermatology,Surgery,Dr. Smith,Female,32,8657,7,97,Adult,High cost
+P1002,Cardiology,Surgery,Dr. Martinez,Male,4,6535,8,64,Infant,Low cost
+P1003,Oncology,Surgery,Dr. Rodriguez,Male,84,16490,13,76,Elderly,High cost
+P1004,Orthopedics,Observation,Dr. Martinez,Male,1,1754,1,94,Infant,Low cost
+P1005,Pediatrics,Therapy,Dr. Jones,Male,44,1837,3,74,Adult,Low cost
+P1006,Cardiology,Therapy,Dr. Garcia,Female,6,6977,9,84,Child,Low cost
+P1007,Cardiology,Observation,Dr. Johnson,Female,81,1466,2,86,Elderly,Low cost
+P1008,Orthopedics,Surgery,Dr. Smith,Female,38,6307,8,56,Adult,Low cost
+P1009,Pediatrics,Therapy,Dr. Davis,Female,47,2332,7,72,Middle Age,Low cost
+P1010,Orthopedics,Therapy,Dr. Johnson,Female,22,5375,5,60,Youth,Low cost
+P1011,Pediatrics,Observation,Dr. Jones,Other,82,1609,3,64,Elderly,Low cost
+P1012,Dermatology,Therapy,Dr. Smith,Male,5,3584,8,67,Infant,Low cost
+P1013,Cardiology,Medication,Dr. Martinez,Female,41,2241,4,75,Adult,Low cost
+P1014,Dermatology,Observation,Dr. Williams,Male,32,1725,3,84,Adult,Low cost
+P1015,Neurology,Observation,Dr. Martinez,Male,29,483,3,81,Youth,Low cost
+P1016,Cardiology,Surgery,Dr. Johnson,Male,21,17977,15,77,Youth,High cost
+P1017,Oncology,Surgery,Dr. Miller,Male,60,13669,9,85,Middle Age,High cost
+P1018,General Medicine,Surgery,Dr. Johnson,Female,69,17302,9,99,Elderly,High cost
+P1019,Dermatology,Therapy,Dr. Johnson,Male,21,4716,2,96,Youth,Low cost
+P1020,Dermatology,Therapy,Dr. Rodriguez,Female,65,1871,6,90,Elderly,Low cost
+P1021,Oncology,Medication,Dr. Williams,Male,21,4918,5,50,Youth,Low cost
+P1022,Oncology,Therapy,Dr. Davis,Male,47,3519,5,53,Middle Age,Low cost
+P1023,Orthopedics,Surgery,Dr. Johnson,Female,9,17461,13,99,Child,High cost
+P1024,Orthopedics,Medication,Dr. Davis,Female,22,2671,5,88,Youth,Low cost
+P1025,Pediatrics,Medication,Dr. Rodriguez,Female,89,2147,3,75,Elderly,Low cost
+P1026,Dermatology,Therapy,Dr. Davis,Female,58,1991,5,64,Middle Age,Low cost
+P1027,Cardiology,Therapy,Dr. Smith,Female,30,5820,5,50,Adult,Low cost
+P1028,Cardiology,Surgery,Dr. Brown,Male,5,19084,10,54,Infant,High cost
+P1029,Oncology,Medication,Dr. Jones,Female,28,4917,2,96,Youth,Low cost
+P1030,Oncology,Observation,Dr. Brown,Female,53,589,1,56,Middle Age,Low cost
+P1031,Dermatology,Observation,Dr. Garcia,Male,60,1969,3,53,Middle Age,Low cost
+P1032,Dermatology,Surgery,Dr. Smith,Male,44,18116,6,65,Adult,High cost
+P1033,Orthopedics,Medication,Dr. Rodriguez,Male,55,2003,3,79,Middle Age,Low cost
+P1034,Orthopedics,Surgery,Dr. Davis,Female,71,6604,5,91,Elderly,Low cost
+P1035,Oncology,Surgery,Dr. Johnson,Female,31,7724,11,81,Adult,High cost
+P1036,Pediatrics,Medication,Dr. Miller,Female,22,3604,1,74,Youth,Low cost
+P1037,Neurology,Observation,Dr. Jones,Male,72,1555,3,81,Elderly,Low cost
+P1038,Orthopedics,Medication,Dr. Jones,Male,8,4941,1,97,Child,Low cost
+P1039,Neurology,Surgery,Dr. Smith,Female,65,18970,13,60,Elderly,High cost
+P1040,Cardiology,Surgery,Dr. Williams,Male,9,16062,8,75,Child,High cost
+P1041,Cardiology,Medication,Dr. Martinez,Female,80,1171,4,92,Elderly,Low cost
+P1042,Oncology,Therapy,Dr. Jones,Male,41,2955,6,75,Adult,Low cost
+P1043,Orthopedics,Therapy,Dr. Davis,Male,10,1076,9,89,Child,Low cost
+P1044,Oncology,Surgery,Dr. Johnson,Female,65,9345,7,72,Elderly,High cost
+P1045,Cardiology,Medication,Dr. Garcia,Male,57,4950,3,89,Middle Age,Low cost
+P1046,General Medicine,Surgery,Dr. Rodriguez,Male,85,6697,7,66,Elderly,Low cost
+P1047,Cardiology,Surgery,Dr. Rodriguez,Male,37,14909,8,95,Adult,High cost
+P1048,Neurology,Medication,Dr. Jones,Female,33,916,1,90,Adult,Low cost
+P1049,Pediatrics,Therapy,Dr. Smith,Male,17,6219,6,60,Teenager,Low cost
+P1050,Dermatology,Observation,Dr. Rodriguez,Female,72,219,1,54,Elderly,Low cost
+P1051,Dermatology,Medication,Dr. Rodriguez,Male,48,1713,4,58,Middle Age,Low cost
+P1052,Cardiology,Therapy,Dr. Garcia,Female,6,3931,5,93,Child,Low cost
+P1053,Orthopedics,Surgery,Dr. Garcia,Female,53,15168,7,65,Middle Age,High cost
+P1054,General Medicine,Medication,Dr. Williams,Female,4,1969,3,100,Infant,Low cost
+P1055,Pediatrics,Medication,Dr. Jones,Male,90,1385,4,52,Elderly,Low cost
+P1056,General Medicine,Observation,Dr. Brown,Male,59,916,2,100,Middle Age,Low cost
+P1057,General Medicine,Medication,Dr. Brown,Male,25,3764,3,67,Youth,Low cost
+P1058,General Medicine,Surgery,Dr. Jones,Male,66,11548,15,84,Elderly,High cost
+P1059,Neurology,Surgery,Dr. Johnson,Female,34,7925,14,66,Adult,High cost
+P1060,Cardiology,Surgery,Dr. Martinez,Male,41,12149,14,82,Adult,High cost
+P1061,Cardiology,Observation,Dr. Martinez,Male,6,1651,2,50,Child,Low cost
+P1062,Oncology,Medication,Dr. Garcia,Male,86,3204,5,70,Elderly,Low cost
+P1063,Dermatology,Surgery,Dr. Jones,Female,86,11691,10,75,Elderly,High cost
+P1064,Dermatology,Therapy,Dr. Rodriguez,Male,54,6447,8,93,Middle Age,Low cost
+P1065,Dermatology,Medication,Dr. Martinez,Female,52,4988,1,69,Middle Age,Low cost
+P1066,Neurology,Medication,Dr. Miller,Female,78,3139,4,78,Elderly,Low cost
+P1067,Pediatrics,Medication,Dr. Rodriguez,Male,22,1194,3,82,Youth,Low cost
+P1068,Dermatology,Therapy,Dr. Johnson,Female,31,6511,6,64,Adult,Low cost
+P1069,General Medicine,Medication,Dr. Williams,Male,32,4392,5,99,Adult,Low cost
+P1070,Cardiology,Observation,Dr. Miller,Female,74,598,3,94,Elderly,Low cost
+P1071,Pediatrics,Observation,Dr. Miller,Male,84,1608,1,98,Elderly,Low cost
+P1072,General Medicine,Surgery,Dr. Miller,Male,90,13486,12,53,Elderly,High cost
+P1073,Oncology,Medication,Dr. Johnson,Male,60,4851,5,88,Middle Age,Low cost
+P1074,Neurology,Observation,Dr. Martinez,Female,65,1073,3,78,Elderly,Low cost
+P1075,Orthopedics,Observation,Dr. Davis,Male,32,1920,3,67,Adult,Low cost
+P1076,General Medicine,Observation,Dr. Brown,Male,10,1661,2,65,Child,Low cost
+P1077,Neurology,Therapy,Dr. Garcia,Female,11,2133,4,64,Child,Low cost
+P1078,Pediatrics,Medication,Dr. Brown,Male,53,3210,5,79,Middle Age,Low cost
+P1079,Pediatrics,Surgery,Dr. Brown,Female,50,19824,14,94,Middle Age,High cost
+P1080,Cardiology,Observation,Dr. Davis,Male,46,811,2,76,Middle Age,Low cost
+P1081,Oncology,Medication,Dr. Davis,Male,56,4478,1,74,Middle Age,Low cost
+P1082,Neurology,Observation,Dr. Williams,Female,17,1474,3,51,Teenager,Low cost
+P1083,Pediatrics,Surgery,Dr. Johnson,Female,18,19202,12,61,Teenager,High cost
+P1084,Cardiology,Therapy,Dr. Miller,Male,59,3677,7,98,Middle Age,Low cost
+P1085,Pediatrics,Therapy,Dr. Miller,Male,11,4852,2,97,Child,Low cost
+P1086,Oncology,Surgery,Dr. Garcia,Male,9,17799,15,52,Child,High cost
+P1087,General Medicine,Surgery,Dr. Brown,Male,3,15179,7,65,Infant,High cost
+P1088,Orthopedics,Observation,Dr. Johnson,Female,28,1152,3,66,Youth,Low cost
+P1089,General Medicine,Therapy,Dr. Williams,Female,15,2341,6,56,Teenager,Low cost
+P1090,Oncology,Surgery,Dr. Jones,Female,49,11498,8,54,Middle Age,High cost
+P1091,Oncology,Medication,Dr. Johnson,Female,39,1491,5,100,Adult,Low cost
+P1092,Cardiology,Therapy,Dr. Rodriguez,Male,48,1564,10,91,Middle Age,Low cost
+P1093,Neurology,Surgery,Dr. Miller,Female,14,12102,10,90,Teenager,High cost
+P1094,General Medicine,Observation,Dr. Williams,Male,67,1532,2,89,Elderly,Low cost
+P1095,General Medicine,Observation,Dr. Davis,Male,76,749,2,65,Elderly,Low cost
+P1096,General Medicine,Surgery,Dr. Jones,Female,32,17295,12,86,Adult,High cost
+P1097,Oncology,Observation,Dr. Garcia,Male,42,572,2,63,Adult,Low cost
+P1098,Neurology,Therapy,Dr. Garcia,Male,77,6744,6,85,Elderly,Low cost
+P1099,Cardiology,Medication,Dr. Johnson,Male,53,4502,5,98,Middle Age,Low cost
+P1100,Orthopedics,Observation,Dr. Davis,Male,3,390,2,64,Infant,Low cost
+P1101,Pediatrics,Medication,Dr. Jones,Female,48,4376,5,83,Middle Age,Low cost
+P1102,Neurology,Observation,Dr. Rodriguez,Male,90,1129,2,69,Elderly,Low cost
+P1103,Neurology,Medication,Dr. Johnson,Female,41,1479,5,98,Adult,Low cost
+P1104,Dermatology,Medication,Dr. Brown,Male,62,2765,5,98,Elderly,Low cost
+P1105,Oncology,Therapy,Dr. Johnson,Female,38,2863,7,61,Adult,Low cost
+P1106,Neurology,Surgery,Dr. Rodriguez,Male,6,5893,13,68,Child,Low cost
+P1107,Dermatology,Medication,Dr. Davis,Male,2,2829,4,80,Infant,Low cost
+P1108,Pediatrics,Therapy,Dr. Williams,Female,33,4913,3,54,Adult,Low cost
+P1109,Pediatrics,Observation,Dr. Johnson,Female,88,309,1,59,Elderly,Low cost
+P1110,General Medicine,Therapy,Dr. Johnson,Other,16,5571,8,88,Teenager,Low cost
+P1111,Oncology,Medication,Dr. Rodriguez,Male,57,2935,5,77,Middle Age,Low cost
+P1112,Neurology,Surgery,Dr. Martinez,Female,13,17496,8,90,Teenager,High cost
+P1113,Orthopedics,Therapy,Dr. Johnson,Male,23,5521,3,60,Youth,Low cost
+P1114,Cardiology,Observation,Dr. Davis,Female,61,796,1,64,Elderly,Low cost
+P1115,Neurology,Therapy,Dr. Davis,Male,30,3167,5,77,Adult,Low cost
+P1116,Cardiology,Medication,Dr. Williams,Female,19,1084,1,60,Teenager,Low cost
+P1117,General Medicine,Therapy,Dr. Martinez,Female,73,3364,9,57,Elderly,Low cost
+P1118,Pediatrics,Therapy,Dr. Miller,Female,65,5423,9,78,Elderly,Low cost
+P1119,Cardiology,Surgery,Dr. Miller,Female,78,9102,5,55,Elderly,High cost
+P1120,Orthopedics,Surgery,Dr. Jones,Female,23,12708,13,91,Youth,High cost
+P1121,Pediatrics,Therapy,Dr. Williams,Other,56,6200,9,55,Middle Age,Low cost
+P1122,Pediatrics,Therapy,Dr. Miller,Male,86,1856,4,71,Elderly,Low cost
+P1123,Pediatrics,Observation,Dr. Jones,Female,52,1866,3,52,Middle Age,Low cost
+P1124,Pediatrics,Surgery,Dr. Garcia,Male,15,17657,11,82,Teenager,High cost
+P1125,General Medicine,Surgery,Dr. Rodriguez,Male,7,8073,13,73,Child,High cost
+P1126,Oncology,Observation,Dr. Davis,Female,27,746,3,58,Youth,Low cost
+P1127,Neurology,Observation,Dr. Davis,Male,81,1446,1,95,Elderly,Low cost
+P1128,Orthopedics,Therapy,Dr. Rodriguez,Male,53,1763,5,57,Middle Age,Low cost
+P1129,Pediatrics,Surgery,Dr. Williams,Female,38,13337,9,76,Adult,High cost
+P1130,General Medicine,Observation,Dr. Davis,Male,71,496,2,62,Elderly,Low cost
+P1131,Oncology,Medication,Dr. Johnson,Male,54,3284,5,67,Middle Age,Low cost
+P1132,General Medicine,Surgery,Dr. Jones,Female,76,14501,15,81,Elderly,High cost
+P1133,General Medicine,Medication,Dr. Davis,Female,45,3223,5,98,Middle Age,Low cost
+P1134,Oncology,Observation,Dr. Davis,Female,25,1628,1,86,Youth,Low cost
+P1135,Pediatrics,Medication,Dr. Miller,Male,61,3623,4,92,Elderly,Low cost
+P1136,General Medicine,Medication,Dr. Davis,Female,17,4614,5,71,Teenager,Low cost
+P1137,General Medicine,Surgery,Dr. Davis,Male,59,5251,7,76,Middle Age,Low cost
+P1138,General Medicine,Medication,Dr. Johnson,Male,34,3273,5,94,Adult,Low cost
+P1139,Pediatrics,Surgery,Dr. Garcia,Female,69,11226,10,90,Elderly,High cost
+P1140,Dermatology,Observation,Dr. Rodriguez,Male,9,680,3,93,Child,Low cost
+P1141,Neurology,Medication,Dr. Johnson,Male,13,1323,4,60,Teenager,Low cost
+P1142,Dermatology,Therapy,Dr. Smith,Male,8,3403,7,73,Child,Low cost
+P1143,Pediatrics,Medication,Dr. Brown,Female,73,1975,2,61,Elderly,Low cost
+P1144,Cardiology,Observation,Dr. Martinez,Female,64,1394,1,64,Elderly,Low cost
+P1145,Pediatrics,Therapy,Dr. Davis,Male,2,4811,6,93,Infant,Low cost
+P1146,Oncology,Medication,Dr. Johnson,Male,45,2950,4,94,Middle Age,Low cost
+P1147,Neurology,Observation,Dr. Jones,Male,50,1947,2,56,Middle Age,Low cost
+P1148,Orthopedics,Observation,Dr. Martinez,Male,38,1632,2,51,Adult,Low cost
+P1149,General Medicine,Observation,Dr. Jones,Male,88,1793,3,53,Elderly,Low cost
+P1150,Oncology,Observation,Dr. Jones,Female,30,1443,2,64,Adult,Low cost
+P1151,Dermatology,Medication,Dr. Martinez,Male,85,1620,1,90,Elderly,Low cost
+P1152,Dermatology,Surgery,Dr. Jones,Female,5,14495,10,96,Infant,High cost
+P1153,Orthopedics,Surgery,Dr. Jones,Male,54,7877,8,58,Middle Age,High cost
+P1154,General Medicine,Therapy,Dr. Rodriguez,Female,35,2347,6,80,Adult,Low cost
+P1155,General Medicine,Therapy,Dr. Garcia,Female,60,1616,4,98,Middle Age,Low cost
+P1156,Orthopedics,Observation,Dr. Rodriguez,Male,51,228,2,84,Middle Age,Low cost
+P1157,Cardiology,Observation,Dr. Garcia,Female,87,736,3,74,Elderly,Low cost
+P1158,General Medicine,Therapy,Dr. Johnson,Female,61,1205,10,70,Elderly,Low cost
+P1159,Oncology,Medication,Dr. Johnson,Female,60,2975,4,57,Middle Age,Low cost
+P1160,Orthopedics,Surgery,Dr. Smith,Male,64,6902,6,65,Elderly,Low cost
+P1161,Oncology,Medication,Dr. Miller,Male,86,4925,4,87,Elderly,Low cost
+P1162,Dermatology,Medication,Dr. Miller,Female,63,3843,3,52,Elderly,Low cost
+P1163,Dermatology,Therapy,Dr. Brown,Male,31,3971,3,93,Adult,Low cost
+P1164,Neurology,Therapy,Dr. Smith,Male,25,2000,9,55,Youth,Low cost
+P1165,Dermatology,Medication,Dr. Martinez,Female,7,3232,2,58,Child,Low cost
+P1166,General Medicine,Medication,Dr. Johnson,Female,71,2197,5,63,Elderly,Low cost
+P1167,General Medicine,Medication,Dr. Garcia,Female,77,523,3,59,Elderly,Low cost
+P1168,Orthopedics,Therapy,Dr. Williams,Male,4,2079,2,72,Infant,Low cost
+P1169,General Medicine,Medication,Dr. Martinez,Male,23,2673,1,58,Youth,Low cost
+P1170,Dermatology,Observation,Dr. Rodriguez,Male,9,1175,2,99,Child,Low cost
+P1171,Neurology,Surgery,Dr. Davis,Female,79,5710,15,83,Elderly,Low cost
+P1172,Neurology,Observation,Dr. Smith,Male,62,1935,2,77,Elderly,Low cost
+P1173,Dermatology,Surgery,Dr. Davis,Female,57,6204,6,70,Middle Age,Low cost
+P1174,Oncology,Medication,Dr. Johnson,Male,80,4992,3,74,Elderly,Low cost
+P1175,Oncology,Therapy,Dr. Davis,Female,56,1812,3,91,Middle Age,Low cost
+P1176,Dermatology,Medication,Dr. Miller,Male,30,3889,3,79,Adult,Low cost
+P1177,Pediatrics,Observation,Dr. Johnson,Male,41,1562,2,73,Adult,Low cost
+P1178,Orthopedics,Observation,Dr. Johnson,Male,11,390,2,56,Child,Low cost
+P1179,Dermatology,Therapy,Dr. Williams,Female,76,5600,10,71,Elderly,Low cost
+P1180,Dermatology,Surgery,Dr. Miller,Male,86,17292,11,96,Elderly,High cost
+P1181,Cardiology,Therapy,Dr. Martinez,Male,14,5734,10,63,Teenager,Low cost
+P1182,Orthopedics,Observation,Dr. Brown,Female,45,1931,3,73,Middle Age,Low cost
+P1183,Cardiology,Therapy,Dr. Martinez,Male,55,5595,10,51,Middle Age,Low cost
+P1184,Oncology,Therapy,Dr. Smith,Male,90,3531,7,72,Elderly,Low cost
+P1185,Cardiology,Medication,Dr. Williams,Female,52,1070,2,97,Middle Age,Low cost
+P1186,Dermatology,Surgery,Dr. Johnson,Female,28,11163,11,79,Youth,High cost
+P1187,Neurology,Medication,Dr. Garcia,Male,42,1195,1,59,Adult,Low cost
+P1188,Orthopedics,Surgery,Dr. Johnson,Male,85,11947,12,88,Elderly,High cost
+P1189,Pediatrics,Observation,Dr. Jones,Male,66,433,2,77,Elderly,Low cost
+P1190,Cardiology,Therapy,Dr. Martinez,Male,86,3526,2,64,Elderly,Low cost
+P1191,Pediatrics,Surgery,Dr. Smith,Male,28,17572,7,98,Youth,High cost
+P1192,Neurology,Therapy,Dr. Garcia,Male,64,4527,4,58,Elderly,Low cost
+P1193,Pediatrics,Medication,Dr. Rodriguez,Female,86,3401,1,75,Elderly,Low cost
+P1194,General Medicine,Surgery,Dr. Miller,Male,10,19124,10,86,Child,High cost
+P1195,Pediatrics,Observation,Dr. Miller,Male,52,242,2,60,Middle Age,Low cost
+P1196,General Medicine,Observation,Dr. Garcia,Male,14,698,2,87,Teenager,Low cost
+P1197,Pediatrics,Surgery,Dr. Miller,Female,44,8630,10,99,Adult,High cost
+P1198,Orthopedics,Surgery,Dr. Rodriguez,Female,68,13355,8,99,Elderly,High cost
+P1199,Neurology,Therapy,Dr. Williams,Male,19,3096,5,61,Teenager,Low cost
+P1200,Oncology,Medication,Dr. Johnson,Male,81,4547,4,98,Elderly,Low cost
+P1201,Oncology,Observation,Dr. Martinez,Female,80,861,3,70,Elderly,Low cost
+P1202,Orthopedics,Observation,Dr. Johnson,Male,81,820,2,87,Elderly,Low cost
+P1203,Cardiology,Therapy,Dr. Rodriguez,Male,60,4702,2,53,Middle Age,Low cost
+P1204,Neurology,Therapy,Dr. Johnson,Female,12,6038,10,74,Child,Low cost
+P1205,Pediatrics,Surgery,Dr. Davis,Female,74,15679,8,70,Elderly,High cost
+P1206,Oncology,Observation,Dr. Rodriguez,Male,8,1122,1,71,Child,Low cost
+P1207,Dermatology,Surgery,Dr. Rodriguez,Female,6,9059,12,78,Child,High cost
+P1208,Oncology,Medication,Dr. Garcia,Male,37,3673,4,99,Adult,Low cost
+P1209,Neurology,Surgery,Dr. Garcia,Male,13,14141,15,74,Teenager,High cost
+P1210,Neurology,Therapy,Dr. Martinez,Female,43,1667,4,72,Adult,Low cost
+P1211,Neurology,Observation,Dr. Williams,Female,11,834,3,74,Child,Low cost
+P1212,Dermatology,Therapy,Dr. Williams,Female,88,5312,3,91,Elderly,Low cost
+P1213,Dermatology,Observation,Dr. Rodriguez,Male,47,832,1,63,Middle Age,Low cost
+P1214,Neurology,Observation,Dr. Brown,Male,18,517,1,68,Teenager,Low cost
+P1215,General Medicine,Surgery,Dr. Rodriguez,Female,68,5618,15,71,Elderly,Low cost
+P1216,General Medicine,Medication,Dr. Martinez,Male,21,1981,5,60,Youth,Low cost
+P1217,Dermatology,Observation,Dr. Smith,Male,87,1673,1,78,Elderly,Low cost
+P1218,Oncology,Therapy,Dr. Davis,Male,31,3535,9,62,Adult,Low cost
+P1219,Neurology,Observation,Dr. Davis,Female,49,1229,3,76,Middle Age,Low cost
+P1220,Orthopedics,Medication,Dr. Martinez,Male,33,927,4,73,Adult,Low cost
+P1221,Oncology,Surgery,Dr. Rodriguez,Female,37,6374,7,67,Adult,Low cost
+P1222,Pediatrics,Medication,Dr. Miller,Male,29,4195,3,51,Youth,Low cost
+P1223,Pediatrics,Surgery,Dr. Miller,Female,31,11326,6,73,Adult,High cost
+P1224,Orthopedics,Surgery,Dr. Garcia,Female,84,10493,7,58,Elderly,High cost
+P1225,Cardiology,Therapy,Dr. Davis,Female,18,6779,9,78,Teenager,Low cost
+P1226,Oncology,Surgery,Dr. Johnson,Male,28,18680,7,85,Youth,High cost
+P1227,Dermatology,Observation,Dr. Johnson,Female,31,816,1,53,Adult,Low cost
+P1228,Orthopedics,Observation,Dr. Martinez,Male,15,1913,2,88,Teenager,Low cost
+P1229,Oncology,Surgery,Dr. Rodriguez,Female,19,9772,11,50,Teenager,High cost
+P1230,Oncology,Therapy,Dr. Brown,Female,24,6442,3,83,Youth,Low cost
+P1231,Neurology,Surgery,Dr. Rodriguez,Female,65,14079,5,74,Elderly,High cost
+P1232,General Medicine,Observation,Dr. Smith,Female,48,719,3,51,Middle Age,Low cost
+P1233,Neurology,Surgery,Dr. Garcia,Male,85,15293,6,99,Elderly,High cost
+P1234,Oncology,Therapy,Dr. Williams,Male,70,3773,4,99,Elderly,Low cost
+P1235,Dermatology,Observation,Dr. Davis,Female,18,329,3,99,Teenager,Low cost
+P1236,Pediatrics,Surgery,Dr. Jones,Male,26,19512,5,70,Youth,High cost
+P1237,Neurology,Observation,Dr. Rodriguez,Male,5,1742,3,62,Infant,Low cost
+P1238,Neurology,Therapy,Dr. Smith,Female,43,3238,3,73,Adult,Low cost
+P1239,Pediatrics,Observation,Dr. Davis,Female,50,894,1,81,Middle Age,Low cost
+P1240,Dermatology,Observation,Dr. Garcia,Female,67,746,1,96,Elderly,Low cost
+P1241,Pediatrics,Surgery,Dr. Miller,Female,24,13937,9,70,Youth,High cost
+P1242,Cardiology,Surgery,Dr. Garcia,Female,40,12305,14,95,Adult,High cost
+P1243,Pediatrics,Medication,Dr. Davis,Male,6,3388,5,77,Child,Low cost
+P1244,Neurology,Surgery,Dr. Johnson,Female,52,10952,13,97,Middle Age,High cost
+P1245,Dermatology,Medication,Dr. Smith,Male,78,4089,1,58,Elderly,Low cost
+P1246,Cardiology,Medication,Dr. Garcia,Male,73,765,5,59,Elderly,Low cost
+P1247,Dermatology,Observation,Dr. Garcia,Male,10,1375,1,83,Child,Low cost
+P1248,Neurology,Observation,Dr. Garcia,Female,32,432,1,97,Adult,Low cost
+P1249,Orthopedics,Observation,Dr. Rodriguez,Male,72,441,2,99,Elderly,Low cost
+P1250,Neurology,Observation,Dr. Brown,Other,37,1621,2,62,Adult,Low cost
+P1251,Cardiology,Medication,Dr. Johnson,Male,57,1219,3,92,Middle Age,Low cost
+P1252,Neurology,Surgery,Dr. Rodriguez,Female,39,18948,7,95,Adult,High cost
+P1253,Dermatology,Medication,Dr. Garcia,Female,16,2146,2,65,Teenager,Low cost
+P1254,General Medicine,Observation,Dr. Smith,Male,74,955,2,85,Elderly,Low cost
+P1255,Orthopedics,Surgery,Dr. Johnson,Male,62,13612,11,99,Elderly,High cost
+P1256,Pediatrics,Surgery,Dr. Williams,Female,83,6215,12,79,Elderly,Low cost
+P1257,Dermatology,Therapy,Dr. Williams,Female,71,6241,4,99,Elderly,Low cost
+P1258,Orthopedics,Observation,Dr. Rodriguez,Female,8,1902,1,83,Child,Low cost
+P1259,Orthopedics,Therapy,Dr. Williams,Male,29,3834,10,68,Youth,Low cost
+P1260,General Medicine,Surgery,Dr. Jones,Male,71,9496,7,90,Elderly,High cost
+P1261,Neurology,Surgery,Dr. Rodriguez,Female,76,14513,7,60,Elderly,High cost
+P1262,Dermatology,Therapy,Dr. Martinez,Male,4,1665,2,91,Infant,Low cost
+P1263,General Medicine,Therapy,Dr. Brown,Female,54,6063,2,81,Middle Age,Low cost
+P1264,Dermatology,Therapy,Dr. Jones,Male,88,4326,6,79,Elderly,Low cost
+P1265,Cardiology,Surgery,Dr. Williams,Male,62,12609,8,71,Elderly,High cost
+P1266,Oncology,Medication,Dr. Garcia,Female,41,3329,4,58,Adult,Low cost
+P1267,General Medicine,Therapy,Dr. Rodriguez,Female,41,2980,9,57,Adult,Low cost
+P1268,Neurology,Observation,Dr. Brown,Male,7,794,2,89,Child,Low cost
+P1269,Pediatrics,Medication,Dr. Williams,Female,74,3061,2,98,Elderly,Low cost
+P1270,Orthopedics,Observation,Dr. Rodriguez,Male,40,1218,1,55,Adult,Low cost
+P1271,Pediatrics,Observation,Dr. Brown,Male,46,299,1,68,Middle Age,Low cost
+P1272,Pediatrics,Observation,Dr. Jones,Female,14,1082,1,66,Teenager,Low cost
+P1273,Dermatology,Therapy,Dr. Miller,Male,52,1419,10,62,Middle Age,Low cost
+P1274,Neurology,Therapy,Dr. Johnson,Male,58,5504,6,89,Middle Age,Low cost
+P1275,Dermatology,Surgery,Dr. Williams,Female,51,11114,10,85,Middle Age,High cost
+P1276,Neurology,Medication,Dr. Brown,Female,52,4596,1,52,Middle Age,Low cost
+P1277,Cardiology,Medication,Dr. Garcia,Female,67,4243,2,88,Elderly,Low cost
+P1278,Oncology,Medication,Dr. Garcia,Female,41,1831,4,89,Adult,Low cost
+P1279,Dermatology,Therapy,Dr. Martinez,Male,66,5360,9,95,Elderly,Low cost
+P1280,Oncology,Therapy,Dr. Davis,Female,48,3713,3,76,Middle Age,Low cost
+P1281,Oncology,Therapy,Dr. Smith,Female,34,6370,5,96,Adult,Low cost
+P1282,Cardiology,Observation,Dr. Williams,Female,80,1786,2,59,Elderly,Low cost
+P1283,General Medicine,Medication,Dr. Smith,Female,90,1400,2,51,Elderly,Low cost
+P1284,Pediatrics,Therapy,Dr. Miller,Male,89,2670,8,82,Elderly,Low cost
+P1285,General Medicine,Observation,Dr. Smith,Female,67,624,3,70,Elderly,Low cost
+P1286,Dermatology,Observation,Dr. Rodriguez,Male,23,1141,3,71,Youth,Low cost
+P1287,Oncology,Therapy,Dr. Jones,Female,25,3019,6,85,Youth,Low cost
+P1288,Neurology,Medication,Dr. Jones,Female,27,4505,3,80,Youth,Low cost
+P1289,Neurology,Therapy,Dr. Jones,Male,87,5449,8,75,Elderly,Low cost
+P1290,General Medicine,Therapy,Dr. Williams,Male,37,6850,3,72,Adult,Low cost
+P1291,Pediatrics,Therapy,Dr. Davis,Male,69,3221,10,94,Elderly,Low cost
+P1292,Neurology,Medication,Dr. Johnson,Female,76,2460,2,53,Elderly,Low cost
+P1293,Dermatology,Medication,Dr. Brown,Male,53,3205,4,56,Middle Age,Low cost
+P1294,Dermatology,Medication,Dr. Smith,Female,21,3833,4,80,Youth,Low cost
+P1295,Dermatology,Medication,Dr. Jones,Male,83,984,1,91,Elderly,Low cost
+P1296,Oncology,Medication,Dr. Rodriguez,Female,5,1934,4,61,Infant,Low cost
+P1297,Cardiology,Observation,Dr. Davis,Male,38,1995,1,50,Adult,Low cost
+P1298,Neurology,Surgery,Dr. Garcia,Male,83,13901,13,81,Elderly,High cost
+P1299,Orthopedics,Observation,Dr. Jones,Male,15,877,1,96,Teenager,Low cost
+P1300,Pediatrics,Therapy,Dr. Williams,Male,44,3416,5,61,Adult,Low cost
+P1301,Oncology,Observation,Dr. Miller,Female,12,1020,3,56,Child,Low cost
+P1302,Orthopedics,Medication,Dr. Davis,Male,32,555,3,74,Adult,Low cost
+P1303,Orthopedics,Observation,Dr. Jones,Female,39,1392,3,86,Adult,Low cost
+P1304,Cardiology,Therapy,Dr. Garcia,Female,8,6470,3,79,Child,Low cost
+P1305,Neurology,Medication,Dr. Miller,Female,40,1461,3,73,Adult,Low cost
+P1306,Oncology,Medication,Dr. Brown,Female,62,1754,4,97,Elderly,Low cost
+P1307,Oncology,Therapy,Dr. Miller,Female,61,5403,5,98,Elderly,Low cost
+P1308,Orthopedics,Surgery,Dr. Rodriguez,Male,47,6279,14,57,Middle Age,Low cost
+P1309,Cardiology,Medication,Dr. Martinez,Female,22,3187,5,78,Youth,Low cost
+P1310,Cardiology,Medication,Dr. Martinez,Male,66,4149,1,79,Elderly,Low cost
+P1311,Orthopedics,Observation,Dr. Davis,Female,72,1146,3,69,Elderly,Low cost
+P1312,Dermatology,Surgery,Dr. Miller,Male,1,17219,8,87,Infant,High cost
+P1313,Cardiology,Surgery,Dr. Miller,Male,9,13866,5,54,Child,High cost
+P1314,Pediatrics,Surgery,Dr. Jones,Male,18,17547,15,96,Teenager,High cost
+P1315,Dermatology,Observation,Dr. Garcia,Other,49,1118,2,74,Middle Age,Low cost
+P1316,Cardiology,Medication,Dr. Garcia,Male,69,3719,5,58,Elderly,Low cost
+P1317,Dermatology,Medication,Dr. Smith,Female,39,4292,5,77,Adult,Low cost
+P1318,Oncology,Observation,Dr. Brown,Male,45,517,2,62,Middle Age,Low cost
+P1319,Dermatology,Surgery,Dr. Smith,Female,54,15074,5,65,Middle Age,High cost
+P1320,Orthopedics,Surgery,Dr. Johnson,Female,58,14794,15,95,Middle Age,High cost
+P1321,General Medicine,Surgery,Dr. Brown,Female,52,12191,8,84,Middle Age,High cost
+P1322,Orthopedics,Surgery,Dr. Williams,Female,38,8836,14,70,Adult,High cost
+P1323,Oncology,Therapy,Dr. Brown,Male,19,6408,10,64,Teenager,Low cost
+P1324,Pediatrics,Therapy,Dr. Jones,Male,76,2434,8,85,Elderly,Low cost
+P1325,Pediatrics,Surgery,Dr. Garcia,Female,86,11244,13,70,Elderly,High cost
+P1326,Dermatology,Observation,Dr. Miller,Male,49,576,3,80,Middle Age,Low cost
+P1327,Orthopedics,Medication,Dr. Jones,Female,19,4293,1,85,Teenager,Low cost
+P1328,Pediatrics,Observation,Dr. Rodriguez,Female,50,697,2,63,Middle Age,Low cost
+P1329,Neurology,Surgery,Dr. Davis,Female,12,13775,8,53,Child,High cost
+P1330,Neurology,Observation,Dr. Martinez,Female,10,585,3,96,Child,Low cost
+P1331,Dermatology,Medication,Dr. Davis,Male,43,2983,1,63,Adult,Low cost
+P1332,Orthopedics,Surgery,Dr. Davis,Female,90,14902,8,75,Elderly,High cost
+P1333,Orthopedics,Therapy,Dr. Jones,Male,69,6314,7,69,Elderly,Low cost
+P1334,Neurology,Therapy,Dr. Rodriguez,Female,60,1807,9,98,Middle Age,Low cost
+P1335,General Medicine,Therapy,Dr. Brown,Male,53,1374,5,97,Middle Age,Low cost
+P1336,Orthopedics,Surgery,Dr. Jones,Female,75,14488,11,68,Elderly,High cost
+P1337,Orthopedics,Medication,Dr. Garcia,Male,73,2513,4,85,Elderly,Low cost
+P1338,Dermatology,Therapy,Dr. Jones,Female,63,6927,9,79,Elderly,Low cost
+P1339,Orthopedics,Therapy,Dr. Williams,Male,70,5000,4,84,Elderly,Low cost
+P1340,Dermatology,Surgery,Dr. Rodriguez,Male,10,18402,15,53,Child,High cost
+P1341,General Medicine,Surgery,Dr. Miller,Male,81,8791,6,95,Elderly,High cost
+P1342,Orthopedics,Surgery,Dr. Brown,Female,48,5990,14,90,Middle Age,Low cost
+P1343,Dermatology,Observation,Dr. Davis,Male,69,1329,2,50,Elderly,Low cost
+P1344,Cardiology,Therapy,Dr. Rodriguez,Female,3,5114,8,61,Infant,Low cost
+P1345,Cardiology,Surgery,Dr. Rodriguez,Male,25,15154,13,66,Youth,High cost
+P1346,General Medicine,Therapy,Dr. Jones,Female,11,4056,8,79,Child,Low cost
+P1347,Oncology,Medication,Dr. Brown,Male,11,759,1,75,Child,Low cost
+P1348,Pediatrics,Observation,Dr. Rodriguez,Male,82,219,3,60,Elderly,Low cost
+P1349,Cardiology,Observation,Dr. Miller,Female,43,1358,1,83,Adult,Low cost
+P1350,Cardiology,Medication,Dr. Brown,Female,89,4395,3,52,Elderly,Low cost
+P1351,Cardiology,Therapy,Dr. Rodriguez,Female,5,2469,7,51,Infant,Low cost
+P1352,Orthopedics,Medication,Dr. Miller,Female,39,1830,5,65,Adult,Low cost
+P1353,Oncology,Observation,Dr. Rodriguez,Male,18,1818,3,96,Teenager,Low cost
+P1354,Cardiology,Therapy,Dr. Smith,Male,30,1622,7,88,Adult,Low cost
+P1355,General Medicine,Observation,Dr. Garcia,Male,35,1804,2,81,Adult,Low cost
+P1356,Orthopedics,Therapy,Dr. Rodriguez,Female,56,2521,8,55,Middle Age,Low cost
+P1357,General Medicine,Therapy,Dr. Brown,Female,11,3195,4,74,Child,Low cost
+P1358,Dermatology,Medication,Dr. Miller,Male,14,1249,1,69,Teenager,Low cost
+P1359,Pediatrics,Therapy,Dr. Jones,Male,12,2535,8,78,Child,Low cost
+P1360,Oncology,Observation,Dr. Johnson,Male,46,1335,1,88,Middle Age,Low cost
+P1361,Oncology,Therapy,Dr. Miller,Male,53,4176,3,96,Middle Age,Low cost
+P1362,Oncology,Medication,Dr. Martinez,Female,88,3618,2,58,Elderly,Low cost
+P1363,Neurology,Therapy,Dr. Jones,Female,9,2369,8,67,Child,Low cost
+P1364,Pediatrics,Therapy,Dr. Davis,Female,47,3061,5,96,Middle Age,Low cost
+P1365,Dermatology,Observation,Dr. Martinez,Female,59,419,1,69,Middle Age,Low cost
+P1366,Cardiology,Observation,Dr. Garcia,Female,49,1846,2,78,Middle Age,Low cost
+P1367,Neurology,Observation,Dr. Martinez,Male,42,1435,3,62,Adult,Low cost
+P1368,Pediatrics,Therapy,Dr. Williams,Female,41,3387,9,86,Adult,Low cost
+P1369,General Medicine,Medication,Dr. Garcia,Male,51,3490,1,86,Middle Age,Low cost
+P1370,Orthopedics,Medication,Dr. Rodriguez,Male,60,2217,4,68,Middle Age,Low cost
+P1371,General Medicine,Surgery,Dr. Miller,Female,18,15376,9,65,Teenager,High cost
+P1372,Neurology,Medication,Dr. Miller,Female,10,4178,5,80,Child,Low cost
+P1373,Oncology,Observation,Dr. Rodriguez,Female,89,1056,3,52,Elderly,Low cost
+P1374,General Medicine,Therapy,Dr. Rodriguez,Female,11,1895,5,92,Child,Low cost
+P1375,Dermatology,Therapy,Dr. Williams,Female,6,5613,8,98,Child,Low cost
+P1376,Neurology,Observation,Dr. Johnson,Male,34,654,3,97,Adult,Low cost
+P1377,Oncology,Medication,Dr. Davis,Male,60,4599,2,72,Middle Age,Low cost
+P1378,Cardiology,Observation,Dr. Johnson,Male,11,437,3,59,Child,Low cost
+P1379,Neurology,Therapy,Dr. Garcia,Male,27,5268,9,72,Youth,Low cost
+P1380,Pediatrics,Surgery,Dr. Davis,Female,58,10225,6,69,Middle Age,High cost
+P1381,Cardiology,Surgery,Dr. Smith,Female,83,6791,15,60,Elderly,Low cost
+P1382,Dermatology,Medication,Dr. Rodriguez,Male,21,3211,5,77,Youth,Low cost
+P1383,Pediatrics,Medication,Dr. Miller,Female,24,4040,4,51,Youth,Low cost
+P1384,Dermatology,Medication,Dr. Davis,Female,50,536,2,63,Middle Age,Low cost
+P1385,Neurology,Surgery,Dr. Martinez,Male,69,8063,10,70,Elderly,High cost
+P1386,Orthopedics,Observation,Dr. Johnson,Male,63,1280,3,70,Elderly,Low cost
+P1387,Oncology,Observation,Dr. Martinez,Male,15,912,2,79,Teenager,Low cost
+P1388,Oncology,Medication,Dr. Jones,Female,76,1194,2,70,Elderly,Low cost
+P1389,Cardiology,Medication,Dr. Jones,Male,48,1658,5,74,Middle Age,Low cost
+P1390,Pediatrics,Medication,Dr. Martinez,Male,24,4486,5,94,Youth,Low cost
+P1391,Dermatology,Medication,Dr. Rodriguez,Male,37,1649,2,70,Adult,Low cost
+P1392,General Medicine,Observation,Dr. Martinez,Male,46,219,2,58,Middle Age,Low cost
+P1393,Orthopedics,Observation,Dr. Rodriguez,Female,64,1037,3,81,Elderly,Low cost
+P1394,Pediatrics,Observation,Dr. Davis,Male,73,263,1,68,Elderly,Low cost
+P1395,Cardiology,Therapy,Dr. Brown,Female,22,4746,9,85,Youth,Low cost
+P1396,Oncology,Surgery,Dr. Martinez,Male,70,18488,10,84,Elderly,High cost
+P1397,General Medicine,Surgery,Dr. Davis,Female,55,6677,15,98,Middle Age,Low cost
+P1398,Orthopedics,Therapy,Dr. Smith,Male,45,1712,9,57,Middle Age,Low cost
+P1399,General Medicine,Medication,Dr. Brown,Female,76,3372,5,90,Elderly,Low cost
+P1400,Pediatrics,Medication,Dr. Martinez,Male,27,2195,1,86,Youth,Low cost
