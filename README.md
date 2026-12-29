@@ -30,7 +30,7 @@ I turn healthcare data into clear answers: who is most at risk, where care is fa
 
 **Recommendation:** direct funding by the number of untreated people, not by coverage percentage alone.
 
-[Download the presentation](https://github.com/Isokendora/Isokendora/raw/main/HIV_Trends_Deck.pptx)
+[Open the presentation](https://github.com/Isokendora/Isokendora/blob/main/HIV_Trends_Deck.pptx)
 
 ---
 
@@ -48,7 +48,7 @@ I turn healthcare data into clear answers: who is most at risk, where care is fa
 
 **Recommendation:** review oncology first, taking into account how ill its patients are on arrival.
 
-[Download the Power BI dashboard](https://github.com/Isokendora/Isokendora/raw/main/power%20BI%20Project%2012.pbix)
+[Open the Power BI file page](https://github.com/Isokendora/Isokendora/blob/main/power%20BI%20Project%2012.pbix)
 
 ---
 
@@ -65,7 +65,7 @@ I turn healthcare data into clear answers: who is most at risk, where care is fa
 
 **Recommendation:** fix how alerts are prioritized across the whole service, starting with critical alerts.
 
-[Download the Tableau dashboard](https://github.com/Isokendora/Isokendora/raw/main/Vitalink%20telehealth%20solutions%20using%20Tableau.twbx)
+[Open the Tableau file page](https://github.com/Isokendora/Isokendora/blob/main/Vitalink%20telehealth%20solutions%20using%20Tableau.twbx)
 
 ---
 
