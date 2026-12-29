@@ -1,15 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-label="Isoken Theodora Osai, Healthcare Data Analyst">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.p{stroke-dasharray:1400;stroke-dashoffset:1400;animation:d 3s ease-out forwards}@keyframes d{to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.p{animation:none;stroke-dashoffset:0}}</style>
-<rect width="1000" height="280" rx="18" fill="#0E2A33"/>
-<text x="50" y="82" font-size="42" font-weight="700" fill="#FFFFFF">Isoken Theodora Osai</text>
-<text x="50" y="118" font-size="21" fill="#7FD6C2">Healthcare Data Analyst</text>
-<path class="p" d="M50 205H190l14-14 14 14h22l10 12 20-76 22 104 14-40h40l16-18 18 18H560" fill="none" stroke="#FF8A5B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="590" y="194" width="34" height="34" rx="4" fill="#2F9C8A"/>
-<rect x="642" y="170" width="34" height="58" rx="4" fill="#2F9C8A"/>
-<rect x="694" y="182" width="34" height="46" rx="4" fill="#2F9C8A"/>
-<rect x="746" y="146" width="34" height="82" rx="4" fill="#2F9C8A"/>
-<rect x="798" y="158" width="34" height="70" rx="4" fill="#2F9C8A"/>
-<rect x="850" y="120" width="34" height="108" rx="4" fill="#2F9C8A"/>
-<rect x="902" y="96" width="34" height="132" rx="4" fill="#FF8A5B"/>
-<text x="330" y="256" font-size="16" fill="#B9CDD2">From patient data to clear decisions</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-label="Isoken Theodora Osai, Healthcare Data Analyst">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.name{animation:rise .9s ease-out both}
+.role{animation:rise .9s ease-out .25s both}
+.line{stroke:#2F9C8A;stroke-width:2.5;stroke-dasharray:100;animation:draw 2.4s ease-in-out .4s both}
+.glow{stroke:#FF8A5B;stroke-width:3.5;stroke-dasharray:7 200;stroke-dashoffset:7;animation:run 5s linear 2.8s infinite}
+.dot{fill:#FF8A5B;animation:show .4s ease-out 2.6s both}
+.ring{fill:none;stroke:#FF8A5B;stroke-width:2;opacity:0;transform-origin:936px 66px;animation:ping 5s ease-out 2.8s infinite}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes run{0%{stroke-dashoffset:7}70%,100%{stroke-dashoffset:-101}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes ping{0%,64%{opacity:0;transform:scale(1)}68%{opacity:.8}100%{opacity:0;transform:scale(4)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.glow{display:none}}
+</style>
+<rect width="1000" height="240" rx="16" fill="#0E2A33"/>
+<text class="name" x="58" y="92" font-size="44" font-weight="300" fill="#FFFFFF">Isoken Theodora Osai</text>
+<text class="role" x="60" y="126" font-size="18" letter-spacing="1" fill="#7FD6C2">Healthcare Data Analyst</text>
+<path class="line" pathLength="100" d="M60 186H500l10-8 10 8h14l9 10 16-58 18 66 10-18h16C670 186 690 150 735 150S800 122 840 112S900 78 936 66"/>
+<path class="glow" pathLength="100" d="M60 186H500l10-8 10 8h14l9 10 16-58 18 66 10-18h16C670 186 690 150 735 150S800 122 840 112S900 78 936 66"/>
+<circle class="ring" cx="936" cy="66" r="6"/>
+<circle class="dot" cx="936" cy="66" r="6"/>
 </svg>
