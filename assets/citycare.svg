@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 456" role="img" aria-label="Oncology mortality is three times the overall rate">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect width="1000" height="456" rx="14" fill="#0E2A33"/>
+<text x="36" y="48" font-size="25" font-weight="700" fill="#FFFFFF">Oncology mortality is three times the overall rate</text>
+<text x="36" y="76" font-size="16" fill="#B9CDD2">Share of admissions ending in death, by department, 2024 to 2025 (overall: 5.0%)</text>
+<text x="236" y="119" font-size="17" text-anchor="end" fill="#FFFFFF">Oncology</text><rect x="252" y="100" width="498" height="26" rx="4" fill="#FF8A5B"/><text x="760" y="119" font-size="17" font-weight="600" fill="#FFFFFF">16.0%</text>
+<text x="236" y="157" font-size="17" text-anchor="end" fill="#FFFFFF">Neurology</text><rect x="252" y="138" width="246" height="26" rx="4" fill="#2F9C8A"/><text x="508" y="157" font-size="17" font-weight="600" fill="#FFFFFF">7.9%</text>
+<text x="236" y="195" font-size="17" text-anchor="end" fill="#FFFFFF">Emergency</text><rect x="252" y="176" width="205" height="26" rx="4" fill="#2F9C8A"/><text x="467" y="195" font-size="17" font-weight="600" fill="#FFFFFF">6.6%</text>
+<text x="236" y="233" font-size="17" text-anchor="end" fill="#FFFFFF">Cardiology</text><rect x="252" y="214" width="162" height="26" rx="4" fill="#2F9C8A"/><text x="424" y="233" font-size="17" font-weight="600" fill="#FFFFFF">5.2%</text>
+<text x="236" y="271" font-size="17" text-anchor="end" fill="#FFFFFF">General Surgery</text><rect x="252" y="252" width="59" height="26" rx="4" fill="#2F9C8A"/><text x="321" y="271" font-size="17" font-weight="600" fill="#FFFFFF">1.9%</text>
+<text x="236" y="309" font-size="17" text-anchor="end" fill="#FFFFFF">Orthopedics</text><rect x="252" y="290" width="44" height="26" rx="4" fill="#2F9C8A"/><text x="306" y="309" font-size="17" font-weight="600" fill="#FFFFFF">1.4%</text>
+<text x="236" y="347" font-size="17" text-anchor="end" fill="#FFFFFF">Maternity</text><rect x="252" y="328" width="31" height="26" rx="4" fill="#2F9C8A"/><text x="293" y="347" font-size="17" font-weight="600" fill="#FFFFFF">1.0%</text>
+<text x="236" y="385" font-size="17" text-anchor="end" fill="#FFFFFF">Paediatrics</text><rect x="252" y="366" width="12" height="26" rx="4" fill="#2F9C8A"/><text x="274" y="385" font-size="17" font-weight="600" fill="#FFFFFF">0.4%</text>
+<text x="36" y="438" font-size="14" fill="#B9CDD2">4,000 admissions. Practice dataset.</text>
+</svg>
